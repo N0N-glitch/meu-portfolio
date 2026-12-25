@@ -1,7 +1,7 @@
 /* =====================================================
    1) WHATSAPP: 55 + DDD + número, só dígitos
 ===================================================== */
-const WHATSAPP = "5569999373796";
+const WHATSAPP = "5569999406437";
 
 /* Ícone do botão flutuante: cole entre as crases o código <svg> oficial,
    baixado nos materiais de marca do WhatsApp. Vazio, o botão mostra o ícone de conversa do HTML.
