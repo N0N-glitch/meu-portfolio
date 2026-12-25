@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfólio e serviços | Sites e sistemas sob medida</title>
+<meta name="description" content="Sites, cardápios digitais e sistemas para o seu negócio. A partir de R$ 50.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== APRESENTAÇÃO: textos em const SLIDES, no script ===== -->
+<div id="stories" role="dialog" aria-label="Apresentação" hidden>
+  <div class="palco" id="palco">
+    <div class="barras" id="barras"></div>
+    <div id="slides"></div>
+    <button class="seta" id="ant" style="left:6px" aria-label="Voltar">‹</button>
+    <button class="seta" id="prox" style="right:6px" aria-label="Avançar">›</button>
+    <button id="pular">Fechar</button>
+  </div>
+</div>
+
+<header><div class="wrap">
+  <a id="marca" href="#inicio">&lt;/&gt; Meu Portfólio</a><!-- SEU NOME ou marca -->
+  <button id="hamb" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i><span class="conta"></span></button>
+</div>
+<nav id="menu" data-o="3" hidden>
+  <a href="#inicio">Início e resumo</a><a href="#projetos">Acervo de projetos</a><a href="#faq">Dúvidas</a>
+  <a class="btn" href="#servicos">Todos os serviços</a>
+  <a class="btn alt" href="#minha-lista">Minha lista<span class="conta"></span></a>
+  <button id="rever">Ver apresentação</button>
+</nav></header>
+
+<main class="wrap">
+<!-- PÁGINA PRINCIPAL -->
+<div id="v-inicio">
+  <section class="hero" id="inicio">
+    <div>
+      <h1>Sua ideia <em>no ar</em></h1>
+      <p>Sites, cardápios e sistemas feitos para o seu negócio. Do link na bio, a partir de R$ 50, ao pedido que vai da mesa à cozinha.</p>
+      <div class="linha">
+        <a class="btn" href="#servicos">Todos os serviços</a>
+        <a class="btn zap" data-zap target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
+    </div>
+    <div>
+      <div class="previa" aria-hidden="true">
+        <div class="qr"><svg id="qr" viewBox="0 0 21 21" shape-rendering="crispEdges"></svg>Aponte aqui</div>
+        <div class="cel"><b>Seu cardápio</b><span>Pizza <em>R$ 00</em></span><span>Bebida <em>R$ 00</em></span><i>Pedir no WhatsApp</i></div>
+      </div>
+      <p class="legenda">Do QR Code ao pedido no WhatsApp, de páginas simples a sistemas completos.</p>
+    </div>
+  </section>
+  <div class="chamada">
+    <strong>Quer entender tudo em poucos segundos?</strong>
+    <button class="btn alt" id="rever2">Ver apresentação</button>
+  </div>
+  <section>
+    <h2>O que eu faço</h2>
+    <div class="niveis" id="niveis"></div>
+  </section>
+  <section>
+    <h2>Como funciona</h2>
+    <ol class="grid" data-m="1">
+      <li>Escolha o serviço ou monte seu pedido.</li>
+      <li>Alinhamos os detalhes no WhatsApp.</li>
+      <li>Você recebe pronto para celular e computador.</li>
+    </ol>
+    <div class="prazos">
+      <p><strong>Prazos:</strong> definidos no orçamento, depois de alinharmos o que você precisa.</p>
+      <p><strong>Alinhamento:</strong> direto pelo WhatsApp, antes de começar.</p>
+      <p><strong>Domínio e hospedagem são orçados à parte.</strong></p>
+    </div>
+  </section>
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <div class="grid" id="galeria"></div>
+  </section>
+  <section id="faq">
+    <h2>Perguntas frequentes</h2>
+    <div id="perguntas"></div>
+  </section>
+</div>
+
+<!-- VISÃO: TODOS OS SERVIÇOS -->
+<section id="servicos" hidden>
+  <a href="#inicio">‹ Voltar ao início</a>
+  <h2 style="margin-top:20px">Todos os serviços</h2>
+  <div class="filtros" id="filtros"></div>
+  <div class="grid" id="lista"></div>
+</section>
+
+<!-- VISÃO: MINHA LISTA -->
+<section id="minha-lista" hidden>
+  <a href="#servicos">‹ Voltar aos serviços</a>
+  <h2 style="margin-top:20px">Minha lista</h2>
+  <div id="itensLista"></div>
+  <button class="pilula" id="limpar">Limpar lista</button>
+  <div class="resumo" style="margin-top:20px"><p id="resumo" aria-live="polite"></p></div>
+  <label class="campo">Sobre você ou seu negócio (opcional)
+    <textarea id="contexto" rows="3" placeholder="Ramo, onde atende, o que precisa, observações"></textarea></label>
+  <div class="linha"><button class="btn" id="orcar">Fazer orçamento</button></div>
+  <div id="revisao" hidden>
+    <label class="campo" style="margin:0">Revise o que iremos mandar<textarea id="mensagem" rows="8"></textarea></label>
+    <div class="linha"><button class="btn alt" id="copiar">Copiar mensagem</button>
+    <a class="btn zap" id="abrirZap" target="_blank" rel="noopener">Abrir no WhatsApp</a></div>
+  </div>
+</section>
+</main>
+
+<footer data-t="2"><div class="wrap">
+  <p><strong>Domínio e hospedagem são orçados à parte.</strong></p>
+  <div class="linha">
+    <a href="#servicos">Serviços</a><a href="#projetos">Projetos</a><a href="#faq">Dúvidas</a>
+  </div>
+  <div class="linha"><a class="btn zap" data-zap target="_blank" rel="noopener">Falar no WhatsApp</a></div>
+  <!-- Emblema desenhado em SVG (animação no style.css) -->
+  <svg class="emblema" viewBox="0 0 100 100" role="img" aria-label="Emblema">
+    <defs><linearGradient id="fogoEmblema" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100" y2="100"><stop offset="0" stop-color="#ff2638"/><stop offset="1" stop-color="#ff7a18"/></linearGradient></defs>
+    <path pathLength="1" d="M50 4 90 27V73L50 96 10 73V27Z"/>
+    <path pathLength="1" d="M50 50Q68 37 50 22"/>
+    <path pathLength="1" d="M50 50Q68 37 50 22" transform="rotate(120 50 50)"/>
+    <path pathLength="1" d="M50 50Q68 37 50 22" transform="rotate(240 50 50)"/>
+    <path pathLength="1" d="M18 41V57"/>
+    <path pathLength="1" d="M25 41V57"/>
+    <circle cx="80" cy="50" r="3.5"/>
+  </svg>
+</div></footer>
+
+<!-- Botão flutuante: abre a conversa sem mensagem pronta -->
+<!-- O ícone oficial é colado em ICONE_WHATSAPP, no início do script -->
+<a id="flutua" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h13v9H8l-5 4z"/><path d="M19 9h2v11l-4-3h-7v-1"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
