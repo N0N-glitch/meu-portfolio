@@ -145,8 +145,7 @@ textarea{display:block;width:100%;margin-top:8px;padding:12px;background:var(--g
 #marca{font-weight:800}
 #flutua img{width:32px}
 /* Emblema do rodapé: se desenha sozinho */
-.emblema{--m:1;display:block;width:44px;height:44px;opacity:.35;margin:28px auto 0;fill:none;stroke:url(#fogoEmblema);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.emblema{--m:1;display:block;position:absolute;left:16px;bottom:26px;width:40px;height:40px;opacity:.3;pointer-events:none;fill:none;stroke:url(#fogoEmblema);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 .emblema path{stroke-dasharray:1;stroke-dashoffset:0;animation:desenha 10s ease-in-out infinite}
-.emblema circle{fill:#ff7a18;stroke:none;animation:ponto 10s ease-in-out infinite}
 @keyframes desenha{0%{stroke-dashoffset:1}45%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}
-@keyframes ponto{0%,35%{opacity:0}50%,90%{opacity:1}100%{opacity:0}}
+footer{position:relative} /* referência do emblema no canto */
